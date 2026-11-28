@@ -1,0 +1,25 @@
+category_id,name,description,section_code
+1,Fiction,General narrative fiction and stories,FIC
+2,Science Fiction,Speculative fiction dealing with futuristic concepts,SCI
+3,Fantasy,Speculative fiction involving magical elements,FAN
+4,Mystery & Thriller,"Suspense, crime, and detective stories",MYS
+5,Biography & Memoir,Accounts of real lives and personal experiences,BIO
+6,History,"Historical events, eras, and analysis",HIS
+7,Science & Tech,"Scientific research, computing, and technology",TEC
+8,Self-Help & Personal Growth,Guidance on personal development and wellness,SLF
+9,Philosophy,"Philosophical thought, ethics, and logic",PHI
+10,Psychology,"Human behavior, mind, and mental health",PSY
+11,Business & Economics,"Finance, marketing, management, and commerce",BUS
+12,Art & Photography,"Visual arts, architecture, and photography collections",ART
+13,Poetry,Poetic literature and anthology,POE
+14,Comics & Graphic Novels,Sequential art narratives and graphic novels,CGN
+15,Children's Books,Literature for young readers and kids,CHI
+16,Young Adult,Fiction and non-fiction for teen readers,YA
+17,Cookbooks & Culinary,"Recipes, culinary history, and food craft",CKB
+18,Travel & Geography,"Travelogues, maps, and geographical guides",TRV
+19,Religion & Spirituality,Theological studies and spiritual traditions,REL
+20,Reference & Research,"Dictionaries, encyclopedias, and research texts",REF
+21,Horror,Fiction intended to frighten or unsettle,HOR
+22,Classic,Enduring works of literary significance,CLS
+23,Literary Fiction,Character-driven literary fiction,LIT
+24,Dystopian,Fiction set in oppressive or deteriorating societies,DYS

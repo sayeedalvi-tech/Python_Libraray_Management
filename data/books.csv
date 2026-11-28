@@ -1,0 +1,501 @@
+book_id,isbn,title,author,publisher,publication_year,category_id,total_copies,available_copies,location_rack,rental_price,source
+1,978-80-7870-38-1,The Silent Echo,Arthur Pendelton,Beacon Academic Press,2008,2,7,5,SCI-05-A,,A
+2,978-57-2956-74-2,Chronicles of Nebula,Evelyn Carter,Beacon Academic Press,2002,19,8,8,REL-01-D,,A
+3,978-69-5625-49-3,Shadows in the Garden,Arthur Pendelton,Apex Publishing,2012,3,5,0,FAN-06-B,,A
+4,978-82-5979-89-4,Algorithms of Mind,Julian Thorne,Vanguard Media,2006,10,6,3,PSY-13-B,,A
+5,978-41-3466-10-5,A History of Time Keeping,Amara Okafor,Apex Publishing,2002,18,6,2,TRV-11-F,,A
+6,978-52-1023-94-6,Beyond the Horizon,Amara Okafor,O'Reilly Media,2018,1,4,0,FIC-04-E,,A
+7,978-63-9061-17-7,The Art of Simplicity,Dr. Helena Rostova,O'Reilly Media,2003,8,2,0,SLF-15-B,,A
+8,978-62-7102-68-8,Deep Learning Foundations,Marcus Vance,Penguin Random House,1998,17,6,1,CKB-11-D,,A
+9,978-85-2020-65-9,Echoes of Eternity,Dr. Helena Rostova,Beacon Academic Press,2004,3,4,2,FAN-15-D,,A
+10,978-50-8417-44-0,The Quantum Realm,Julian Thorne,Apex Publishing,2001,11,3,0,BUS-03-A,,A
+11,978-67-8635-50-1,Voices of the Past,Amara Okafor,Apex Publishing,2012,6,4,1,HIS-08-C,,A
+12,978-43-2964-21-2,Principles of Modern Economics,Dr. Helena Rostova,O'Reilly Media,2004,15,8,0,CHI-04-C,,A
+13,978-21-5066-55-3,Designing Digital Experiences,Amara Okafor,Penguin Random House,1996,5,7,4,BIO-05-B,,A
+14,978-61-8408-81-4,The Last Empire,Hiroshi Tanaka,Beacon Academic Press,1998,1,5,0,FIC-13-B,,A
+15,978-11-2010-38-5,Midnight Whispers,Dr. Helena Rostova,Beacon Academic Press,2021,4,5,2,MYS-11-F,,A
+16,978-84-5240-19-6,Foundations of Psychology,Evelyn Carter,Apex Publishing,2001,3,7,7,FAN-13-B,,A
+17,978-52-3007-15-7,The Wandering Scholar,Liam O'Connor,Apex Publishing,2000,3,6,3,FAN-14-F,,A
+18,978-73-1483-58-8,Recipes from the Mediterranean,Amara Okafor,Beacon Academic Press,2006,13,3,1,POE-05-C,,A
+19,978-29-1567-88-9,Stars and Galaxies,Claire Dubois,Penguin Random House,2002,15,7,4,CHI-08-D,,A
+20,978-71-1999-21-0,The Architecture of Dreams,Sophia Chen,Vanguard Media,1999,18,5,1,TRV-11-E,,A
+21,978-90-9907-12-1,Mastering Python Data Science,Amara Okafor,O'Reilly Media,2006,8,5,4,SLF-13-D,,A
+22,978-82-9231-51-2,The Enigma Code,Amara Okafor,Horizon Books,2000,12,2,1,ART-10-B,,A
+23,978-45-1959-70-3,Sailing the World,Hiroshi Tanaka,Horizon Books,2019,1,6,1,FIC-03-A,,A
+24,978-94-4951-44-4,The Organic Kitchen,Hiroshi Tanaka,O'Reilly Media,1996,8,8,3,SLF-10-D,,A
+25,978-32-3885-40-5,Urban Planning Principles,Claire Dubois,Horizon Books,2020,12,7,5,ART-15-E,,A
+26,978-99-6761-82-6,The Renaissance Masters,Claire Dubois,Beacon Academic Press,2013,1,3,3,FIC-09-C,,A
+27,978-72-1621-21-7,Starlight Symphony,Evelyn Carter,Beacon Academic Press,2014,6,3,0,HIS-09-D,,A
+28,978-52-4300-26-8,Behavioral Economics Unveiled,Arthur Pendelton,O'Reilly Media,2000,1,8,5,FIC-01-A,,A
+29,978-85-3320-24-9,The Hidden Forest,Hiroshi Tanaka,Horizon Books,1997,5,4,3,BIO-10-A,,A
+30,978-48-6285-27-0,Ancient Civilizations Examined,Dr. Helena Rostova,O'Reilly Media,2008,11,8,7,BUS-11-C,,A
+31,978-98-6846-38-1,Beyond the Horizon Vol. 2,Claire Dubois,Beacon Academic Press,2007,18,4,2,TRV-03-B,,A
+32,978-99-7415-82-2,The Organic Kitchen Vol. 3,Evelyn Carter,Beacon Academic Press,2014,1,4,4,FIC-04-F,,A
+33,978-73-3304-52-3,Stars and Galaxies Vol. 4,Marcus Vance,Beacon Academic Press,2006,4,4,1,MYS-11-A,,A
+34,978-67-1186-43-4,Starlight Symphony Vol. 5,Julian Thorne,Beacon Academic Press,2017,11,2,1,BUS-05-A,,A
+35,978-16-7323-66-5,The Organic Kitchen Vol. 1,Amara Okafor,Beacon Academic Press,2023,1,5,3,FIC-15-D,,A
+36,978-58-2661-71-6,Principles of Modern Economics Vol. 2,Claire Dubois,O'Reilly Media,2019,18,7,3,TRV-03-D,,A
+37,978-47-1328-50-7,Shadows in the Garden Vol. 3,Sophia Chen,Apex Publishing,1997,2,4,1,SCI-15-D,,A
+38,978-80-2525-53-8,Beyond the Horizon Vol. 4,Claire Dubois,Penguin Random House,2023,3,5,5,FAN-01-D,,A
+39,978-87-8113-30-9,Mastering Python Data Science Vol. 5,Evelyn Carter,Apex Publishing,2005,6,3,1,HIS-07-F,,A
+40,978-43-5612-48-0,Recipes from the Mediterranean Vol. 1,Julian Thorne,Apex Publishing,1996,18,5,4,TRV-09-D,,A
+41,978-56-1062-64-1,A History of Time Keeping Vol. 2,Marcus Vance,Horizon Books,2021,2,7,7,SCI-04-A,,A
+42,978-31-5781-20-2,The Silent Echo Vol. 3,Liam O'Connor,Apex Publishing,2004,7,8,6,TEC-08-D,,A
+43,978-21-9914-59-3,The Hidden Forest Vol. 4,Dr. Helena Rostova,Horizon Books,2023,9,5,2,PHI-03-D,,A
+44,978-66-8619-43-4,Chronicles of Nebula Vol. 5,Julian Thorne,Horizon Books,2013,9,2,0,PHI-13-F,,A
+45,978-20-6632-79-5,The Enigma Code Vol. 1,Amara Okafor,Penguin Random House,2002,4,6,0,MYS-14-D,,A
+46,978-63-9773-97-6,Starlight Symphony Vol. 2,Liam O'Connor,Penguin Random House,2023,17,3,3,CKB-05-A,,A
+47,978-74-9467-83-7,Designing Digital Experiences Vol. 3,Claire Dubois,Beacon Academic Press,1998,2,8,7,SCI-03-B,,A
+48,978-26-1699-64-8,The Art of Simplicity Vol. 4,Marcus Vance,O'Reilly Media,2008,7,3,1,TEC-14-E,,A
+49,978-18-2425-59-9,Echoes of Eternity Vol. 5,Hiroshi Tanaka,Vanguard Media,2012,11,4,2,BUS-09-D,,A
+50,978-99-9561-63-0,Ancient Civilizations Examined Vol. 1,Marcus Vance,Vanguard Media,1999,1,3,0,FIC-15-A,,A
+51,978-46-9775-54-1,Stars and Galaxies Vol. 2,Amara Okafor,Horizon Books,2007,4,7,7,MYS-10-E,,A
+52,978-32-5512-61-2,Foundations of Psychology Vol. 3,Dr. Helena Rostova,Penguin Random House,2014,2,7,6,SCI-01-D,,A
+53,978-98-4892-16-3,The Hidden Forest Vol. 4,Liam O'Connor,Horizon Books,2023,11,4,0,BUS-06-C,,A
+54,978-72-2609-39-4,The Quantum Realm Vol. 5,Dr. Helena Rostova,Horizon Books,2018,9,5,2,PHI-05-F,,A
+55,978-92-2462-34-5,The Last Empire Vol. 1,Liam O'Connor,Beacon Academic Press,2024,20,8,6,REF-12-D,,A
+56,978-57-1920-75-6,Urban Planning Principles Vol. 2,Dr. Helena Rostova,Apex Publishing,2004,17,7,6,CKB-03-E,,A
+57,978-13-3846-34-7,The Hidden Forest Vol. 3,Julian Thorne,Apex Publishing,2002,19,2,1,REL-01-C,,A
+58,978-45-7035-69-8,Sailing the World Vol. 4,Hiroshi Tanaka,Vanguard Media,2015,7,2,2,TEC-01-B,,A
+59,978-86-8308-32-9,Principles of Modern Economics Vol. 5,Liam O'Connor,Penguin Random House,2012,16,4,2,YA-03-C,,A
+60,978-46-1449-59-0,The Organic Kitchen Vol. 1,Evelyn Carter,Beacon Academic Press,2022,3,6,6,FAN-04-B,,A
+61,978-96-4387-44-1,Mastering Python Data Science Vol. 2,Amara Okafor,Penguin Random House,1995,8,8,0,SLF-08-B,,A
+62,978-86-1138-38-2,Mastering Python Data Science Vol. 3,Sophia Chen,Penguin Random House,2020,6,4,2,HIS-07-D,,A
+63,978-68-5128-37-3,Behavioral Economics Unveiled Vol. 4,Liam O'Connor,Horizon Books,2016,12,6,6,ART-10-D,,A
+64,978-10-9380-94-4,Stars and Galaxies Vol. 5,Arthur Pendelton,Penguin Random House,2015,4,6,4,MYS-05-C,,A
+65,978-71-2045-53-5,The Enigma Code Vol. 1,Sophia Chen,O'Reilly Media,2005,4,8,4,MYS-05-F,,A
+66,978-34-3456-76-6,Sailing the World Vol. 2,Julian Thorne,Apex Publishing,2020,10,8,6,PSY-11-C,,A
+67,978-13-9148-47-7,The Enigma Code Vol. 3,Sophia Chen,Vanguard Media,2007,5,5,5,BIO-01-E,,A
+68,978-34-6622-38-8,Sailing the World Vol. 4,Hiroshi Tanaka,O'Reilly Media,2020,19,5,5,REL-06-E,,A
+69,978-94-3967-47-9,The Quantum Realm Vol. 5,Marcus Vance,Vanguard Media,1999,6,7,4,HIS-12-E,,A
+70,978-97-6499-93-0,Urban Planning Principles Vol. 1,Marcus Vance,Beacon Academic Press,2006,6,3,2,HIS-07-C,,A
+71,978-84-5817-69-1,Principles of Modern Economics Vol. 2,Marcus Vance,Vanguard Media,1996,9,8,1,PHI-08-B,,A
+72,978-97-7253-77-2,The Wandering Scholar Vol. 3,Sophia Chen,Vanguard Media,1996,4,8,2,MYS-03-B,,A
+73,978-82-8496-28-3,Voices of the Past Vol. 4,Arthur Pendelton,O'Reilly Media,2000,14,8,1,CGN-08-C,,A
+74,978-50-1950-10-4,Mastering Python Data Science Vol. 5,Liam O'Connor,Horizon Books,2001,6,8,2,HIS-10-B,,A
+75,978-26-8105-91-5,Foundations of Psychology Vol. 1,Amara Okafor,Vanguard Media,2008,3,5,3,FAN-01-A,,A
+76,978-57-1230-51-6,Recipes from the Mediterranean Vol. 2,Hiroshi Tanaka,Beacon Academic Press,1995,7,7,0,TEC-11-F,,A
+77,978-98-6641-49-7,Deep Learning Foundations Vol. 3,Dr. Helena Rostova,Apex Publishing,2007,8,6,4,SLF-05-B,,A
+78,978-48-5764-68-8,Shadows in the Garden Vol. 4,Hiroshi Tanaka,Penguin Random House,2011,2,4,3,SCI-15-F,,A
+79,978-72-6885-34-9,A History of Time Keeping Vol. 5,Dr. Helena Rostova,Vanguard Media,1995,11,3,1,BUS-12-B,,A
+80,978-85-9267-31-0,The Art of Simplicity Vol. 1,Marcus Vance,Horizon Books,2017,1,7,0,FIC-07-F,,A
+81,978-89-1796-86-1,Echoes of Eternity Vol. 2,Evelyn Carter,O'Reilly Media,1998,18,7,0,TRV-01-F,,A
+82,978-66-7230-25-2,Algorithms of Mind Vol. 3,Hiroshi Tanaka,Horizon Books,2010,14,7,2,CGN-04-F,,A
+83,978-48-7895-94-3,The Enigma Code Vol. 4,Marcus Vance,O'Reilly Media,2011,1,4,4,FIC-10-F,,A
+84,978-23-9381-89-4,A History of Time Keeping Vol. 5,Marcus Vance,Horizon Books,1998,14,8,1,CGN-08-B,,A
+85,978-43-9571-35-5,The Architecture of Dreams Vol. 1,Arthur Pendelton,O'Reilly Media,2008,7,4,1,TEC-01-E,,A
+86,978-98-8875-52-6,Foundations of Psychology Vol. 2,Julian Thorne,Apex Publishing,1995,7,7,1,TEC-15-A,,A
+87,978-95-9095-29-7,Starlight Symphony Vol. 3,Marcus Vance,Penguin Random House,1997,19,7,1,REL-15-C,,A
+88,978-68-5850-43-8,Mastering Python Data Science Vol. 4,Liam O'Connor,Apex Publishing,1998,8,8,2,SLF-14-A,,A
+89,978-56-6123-64-9,Behavioral Economics Unveiled Vol. 5,Marcus Vance,Apex Publishing,2022,10,8,0,PSY-01-B,,A
+90,978-52-6857-66-0,The Enigma Code Vol. 1,Claire Dubois,Horizon Books,2023,6,7,1,HIS-06-C,,A
+91,978-61-7557-68-1,Beyond the Horizon Vol. 2,Sophia Chen,Vanguard Media,2017,4,8,7,MYS-13-D,,A
+92,978-24-3171-99-2,Mastering Python Data Science Vol. 3,Evelyn Carter,Beacon Academic Press,1998,6,5,4,HIS-08-E,,A
+93,978-33-7221-55-3,The Enigma Code Vol. 4,Claire Dubois,Apex Publishing,2022,15,7,2,CHI-08-D,,A
+94,978-66-1753-18-4,Algorithms of Mind Vol. 5,Sophia Chen,O'Reilly Media,2005,14,2,2,CGN-14-F,,A
+95,978-82-4669-95-5,The Wandering Scholar Vol. 1,Arthur Pendelton,Penguin Random House,2011,19,7,1,REL-07-F,,A
+96,978-71-6664-94-6,The Organic Kitchen Vol. 2,Amara Okafor,Beacon Academic Press,2021,8,8,8,SLF-15-E,,A
+97,978-92-3571-74-7,Chronicles of Nebula Vol. 3,Liam O'Connor,Vanguard Media,2022,1,3,0,FIC-13-D,,A
+98,978-52-5557-16-8,Voices of the Past Vol. 4,Hiroshi Tanaka,Beacon Academic Press,2012,8,7,6,SLF-07-B,,A
+99,978-66-8341-21-9,Shadows in the Garden Vol. 5,Liam O'Connor,Vanguard Media,2005,15,2,1,CHI-12-F,,A
+100,978-61-7755-14-0,The Silent Echo Vol. 1,Hiroshi Tanaka,Penguin Random House,1995,4,8,1,MYS-13-E,,A
+101,978-0-553-29698-2,The Catcher in the Rye,J.D. Salinger,"Little, Brown and Company",,22,1,1,,7.0,B
+102,978-0-330-25864-8,Animal Farm,George Orwell,Penguin Books,,22,1,1,,5.5,B
+103,978-0-14-118776-1,One Hundred Years of Solitude,Gabriel Garcia Marquez,Penguin Books,,23,1,1,,6.5,B
+104,978-0-525-47535-5,The Great Gatsby,F. Scott Fitzgerald,Scribner,,22,1,1,,8.0,B
+105,978-0-141-44171-6,Jane Eyre,Charlotte Bronte,Penguin Classics,,22,1,1,,4.0,B
+106,978-0-307-37840-1,The Alchemist,Paulo Coelho,HarperOne,,1,1,1,,2.5,B
+107,978-0-679-76489-8,Harry Potter and the Sorcerers Stone,J.K. Rowling,Scholastic,,3,1,1,,7.0,B
+108,978-0-7432-4722-4,The Da Vinci Code,Dan Brown,Doubleday,,4,1,1,,8.0,B
+109,978-0-09-957807-9,A Game of Thrones,George R.R. Martin,Bantam,,3,1,1,,7.5,B
+110,978-0-393-05081-8,A Peoples History of the United States,Howard Zinn,Harper Perennial,,6,1,1,,9.0,B
+111,978-0-19-280551-1,The Guns of August,Barbara W. Tuchman,Oxford University Press,,6,1,1,,7.0,B
+112,978-0-307-58837-1,Sapiens: A Brief History of Humankind,Yuval Noah Harari,Harper Perennial,,6,1,0,,8.0,B
+113,978-0-375-41398-8,The Diary of a Young Girl,Anne Frank,Bantam,,6,1,0,,6.5,B
+114,978-0-14-044930-3,The Histories,Herodotus,Penguin Classics,,6,1,1,,5.5,B
+115,978-0-393-91257-8,"Guns, Germs, and Steel: The Fates of Human Societies",Jared Diamond,W. W. Norton & Company,,6,1,1,,7.0,B
+116,978-0-7432-7357-1,1491: New Revelations of the Americas Before Columbus,Charles C. Mann,Vintage Books,,6,1,0,,6.5,B
+117,978-0-679-64115-3,1984,George Orwell,Penguin Books,,24,1,1,,6.5,B
+118,978-0-14-143951-8,Pride and Prejudice,Jane Austen,Penguin Classics,,22,1,1,,5.0,B
+119,978-0-452-28240-7,Brave New World,Aldous Huxley,Harper Perennial,,24,1,1,,6.5,B
+120,978-0-670-81302-4,The Road,Cormac McCarthy,Knopf,,24,1,1,,7.0,B
+121,978-0-385-33312-0,The Shining,Stephen King,Doubleday,,21,1,1,,6.0,B
+122,978-0-451-52993-5,Fahrenheit 451,Ray Bradbury,Ballantine Books,,24,1,1,,5.5,B
+123,978-0-345-39180-3,Dune,Frank Herbert,Ace,,2,1,1,,8.5,B
+124,978-0-375-50167-0,The Road,Cormac McCarthy,Vintage,,24,1,1,,7.0,B
+125,978-0-06-025492-6,Where the Wild Things Are,Maurice Sendak,HarperCollins,,15,1,1,,3.5,B
+126,978-0-06-112241-5,The Kite Runner,Khaled Hosseini,Riverhead Books,,1,1,1,,5.5,B
+127,978-0-06-440055-8,Charlotte's Web,E.B. White,Harper & Row,,15,1,1,,4.0,B
+128,978-0-679-77644-3,Beloved,Toni Morrison,Knopf,,1,1,1,,6.5,B
+129,978-0-14-027526-3,A Tale of Two Cities,Charles Dickens,Penguin Books,,22,1,1,,4.5,B
+130,978-0-7434-7679-3,The Stand,Stephen King,Doubleday,,21,1,1,,7.0,B
+131,978-0-451-52994-2,Moby Dick,Herman Melville,Penguin Books,,22,1,1,,6.5,B
+132,978-0-06-112008-4,To Kill a Mockingbird,Harper Lee,J.B. Lippincott & Co.,,22,1,1,,5.0,B
+133,978-0-553-57340-1,1984,George Orwell,Penguin Books,,24,1,1,,6.5,B
+134,978-0-7432-4722-5,Angels & Demons,Dan Brown,Doubleday,,4,1,1,,7.5,B
+135,978-0-7432-7356-4,The Hobbit,J.R.R. Tolkien,Houghton Mifflin Harcourt,,3,1,1,,7.0,B
+136,978-27-2679-96-8,The Clockwork Garden Vol. 5,Marcus Vance,Penguin Random House,2008,8,4,0,SLF-01-A,4.0,synthetic
+137,978-93-9928-63-3,Sailing the World Vol. 1,Cormac McCarthy,Penguin Random House,2003,18,4,0,TRV-13-B,8.0,synthetic
+138,978-54-5333-15-7,The Hidden Forest Vol. 7,E.B. White,Beacon Academic Press,2024,4,6,3,MYS-02-E,4.5,synthetic
+139,978-18-1750-94-3,A Cook's Journey,Ingrid Larsen,Vanguard Media,1997,12,4,1,ART-14-A,5.5,synthetic
+140,978-55-4432-95-4,Stars and Galaxies Vol. 6,Yuki Sato,Horizon Books,2015,6,6,0,HIS-10-F,3.5,synthetic
+141,978-58-5422-91-8,Iron and Ivory,Charlotte Bronte,Horizon Books,2005,6,8,0,HIS-04-A,8.5,synthetic
+142,978-37-9179-60-7,The Enigma Code Vol. 2,Sophia Chen,Vanguard Media,1999,7,6,1,TEC-12-E,6.5,synthetic
+143,978-21-1771-24-2,The Renaissance Masters Vol. 3,Priya Nair,Apex Publishing,2020,17,8,6,CKB-10-A,5.5,synthetic
+144,978-80-1188-97-1,The Quantum Realm Vol. 8,Carlos Mendes,Penguin Random House,2019,17,5,2,CKB-13-F,5.0,synthetic
+145,978-74-2743-90-4,Voices of the Past Vol. 5,Priya Nair,Penguin Random House,2014,17,3,1,CKB-03-C,8.5,synthetic
+146,978-72-1319-24-5,Mastering Python Data Science Vol. 9,Nadia Rahman,Vanguard Media,2002,1,6,0,FIC-04-E,3.0,synthetic
+147,978-94-8787-80-2,Neural Networks Explained Vol. 9,J.K. Rowling,Penguin Random House,2022,5,3,3,BIO-04-E,8.5,synthetic
+148,978-61-7118-66-8,Modern Macroeconomics,Cormac McCarthy,Beacon Academic Press,2002,23,5,1,LIT-02-C,2.5,synthetic
+149,978-90-1964-39-1,The Glass Orchard Vol. 4,Julian Thorne,Vanguard Media,1997,1,2,2,FIC-04-C,7.5,synthetic
+150,978-41-8749-62-3,Paper Cities Vol. 3,Hiroshi Tanaka,Beacon Academic Press,2016,24,8,6,DYS-06-D,5.5,synthetic
+151,978-23-5073-34-3,River of Ashes Vol. 7,E.B. White,O'Reilly Media,1999,24,6,3,DYS-03-C,6.0,synthetic
+152,978-93-9856-11-1,Beyond the Horizon Vol. 9,Rohan Mehta,Apex Publishing,2000,4,1,1,MYS-08-D,4.0,synthetic
+153,978-10-7396-43-7,Voices of the Valley Vol. 1,George R.R. Martin,O'Reilly Media,2017,6,7,7,HIS-03-B,4.5,synthetic
+154,978-17-1821-84-7,The Glass Orchard,Maurice Sendak,Penguin Random House,2000,2,6,0,SCI-09-A,9.0,synthetic
+155,978-61-2964-82-3,Midnight Whispers Vol. 2,Herman Melville,Penguin Random House,1996,22,4,4,CLS-02-D,7.5,synthetic
+156,978-95-6147-40-4,The Glass Orchard Vol. 6,Charles C. Mann,Apex Publishing,2016,9,4,2,PHI-08-C,8.5,synthetic
+157,978-19-9808-37-8,The Understudy Vol. 8,J.K. Rowling,Apex Publishing,2024,20,2,1,REF-15-A,4.0,synthetic
+158,978-88-9666-11-8,The Organic Kitchen Vol. 8,Howard Zinn,Horizon Books,1998,18,5,1,TRV-05-A,3.0,synthetic
+159,978-53-4335-97-4,Principles of Mindful Living Vol. 5,Maurice Sendak,O'Reilly Media,2003,10,4,0,PSY-02-F,5.5,synthetic
+160,978-91-5291-30-7,A Cook's Journey Vol. 1,Toni Morrison,Horizon Books,2008,11,3,0,BUS-02-A,8.0,synthetic
+161,978-65-3088-15-4,Dragons of the North Vol. 1,Herodotus,Beacon Academic Press,2023,12,3,2,ART-04-F,4.0,synthetic
+162,978-40-3662-32-6,Tides of Memory Vol. 9,Evelyn Carter,Apex Publishing,2018,14,3,2,CGN-13-D,8.5,synthetic
+163,978-30-2771-58-0,Tides of Memory,Ray Bradbury,Apex Publishing,2001,8,5,3,SLF-06-C,9.0,synthetic
+164,978-94-4164-61-5,Roots of Civilization,Dan Brown,Beacon Academic Press,2019,8,1,1,SLF-06-F,6.5,synthetic
+165,978-65-9379-24-6,Ancient Civilizations Examined Vol. 7,Charles Dickens,Apex Publishing,2003,12,6,0,ART-12-D,2.5,synthetic
+166,978-56-8066-18-5,The Cartographer's Daughter,J.R.R. Tolkien,Vanguard Media,2016,18,4,0,TRV-12-C,6.5,synthetic
+167,978-34-7888-95-6,The Enigma Code Vol. 5,Carlos Mendes,Horizon Books,2023,18,3,1,TRV-10-E,4.5,synthetic
+168,978-36-8043-84-9,The Renaissance Masters Vol. 1,Liam O'Connor,Vanguard Media,2009,10,5,3,PSY-08-F,4.0,synthetic
+169,978-46-9445-94-9,Winter at Harrow Hall Vol. 3,Yuval Noah Harari,Beacon Academic Press,2021,22,2,0,CLS-11-C,4.0,synthetic
+170,978-70-2193-68-6,The Hidden Planet Vol. 1,Priya Nair,Penguin Random House,2001,2,4,3,SCI-08-D,4.0,synthetic
+171,978-38-3881-99-8,Voices of the Valley,Stephen King,Beacon Academic Press,2012,4,7,3,MYS-15-A,6.0,synthetic
+172,978-80-8305-30-7,Midnight on Elm Street Vol. 8,Cormac McCarthy,Vanguard Media,2019,20,7,3,REF-14-F,4.5,synthetic
+173,978-45-8206-19-4,Street Photography Basics,Paulo Coelho,Vanguard Media,2005,16,4,2,YA-15-E,3.0,synthetic
+174,978-37-2052-63-6,Echoes of Eternity Vol. 7,Yuval Noah Harari,Penguin Random House,2009,23,3,3,LIT-01-B,9.0,synthetic
+175,978-71-1096-55-4,Wanderlust Atlas,Rohan Mehta,O'Reilly Media,2022,19,7,6,REL-09-F,8.0,synthetic
+176,978-72-1475-59-5,Dragons of the North Vol. 4,Fatima Zahra,Horizon Books,2020,9,7,6,PHI-12-B,9.0,synthetic
+177,978-20-8022-27-7,Beyond the Salt Flats Vol. 7,George Orwell,Beacon Academic Press,2003,19,1,1,REL-06-B,6.0,synthetic
+178,978-42-2341-70-0,The Enigma Code Vol. 7,Grace Whitfield,Penguin Random House,1996,9,7,5,PHI-04-F,3.0,synthetic
+179,978-40-3068-70-1,Shadows in the Garden Vol. 1,Charles Dickens,Apex Publishing,2009,20,3,2,REF-13-C,3.5,synthetic
+180,978-30-6096-23-9,Midnight on Elm Street,Evelyn Carter,Vanguard Media,2013,24,2,2,DYS-15-D,5.5,synthetic
+181,978-97-2983-82-0,Foundations of Data Science Vol. 4,Anne Frank,Penguin Random House,2008,4,5,5,MYS-06-A,6.5,synthetic
+182,978-29-8135-32-8,Neural Networks Explained Vol. 7,Liam O'Connor,Vanguard Media,2014,12,8,8,ART-13-D,6.0,synthetic
+183,978-13-9098-51-2,A Quiet Revolution,Frank Herbert,Apex Publishing,2006,13,6,6,POE-05-C,4.5,synthetic
+184,978-76-4130-20-3,The Little Fox Vol. 5,Omar Haddad,O'Reilly Media,2010,18,1,0,TRV-12-D,7.5,synthetic
+185,978-38-7625-98-3,Foundations of Data Science Vol. 1,Howard Zinn,Horizon Books,2013,3,5,2,FAN-08-E,6.5,synthetic
+186,978-99-8434-44-4,The Last Empire Vol. 9,J.K. Rowling,Apex Publishing,1998,11,6,5,BUS-04-C,3.0,synthetic
+187,978-71-5530-85-8,Principles of Mindful Living Vol. 3,Harper Lee,Vanguard Media,1998,7,4,1,TEC-05-B,5.0,synthetic
+188,978-15-1893-80-4,Midnight Whispers Vol. 9,Yuki Sato,Apex Publishing,2015,5,5,3,BIO-02-A,7.0,synthetic
+189,978-16-5136-71-1,The Architecture of Dreams Vol. 8,Dr. Helena Rostova,O'Reilly Media,2010,11,3,0,BUS-10-F,7.5,synthetic
+190,978-76-7232-67-7,Designing Digital Experiences Vol. 7,Howard Zinn,Penguin Random House,2008,20,4,2,REF-10-E,2.5,synthetic
+191,978-90-4457-43-1,Beyond the Salt Flats,J.D. Salinger,Apex Publishing,2000,4,4,4,MYS-02-B,2.5,synthetic
+192,978-39-5720-46-7,The Silent Echo Vol. 8,Dr. Helena Rostova,Horizon Books,2002,10,1,1,PSY-13-F,7.0,synthetic
+193,978-44-3330-19-0,Principles of Modern Economics Vol. 9,J.D. Salinger,Vanguard Media,2014,8,3,2,SLF-08-A,6.0,synthetic
+194,978-66-2317-86-0,Songs of the Highlands Vol. 7,Aldous Huxley,Horizon Books,2005,9,8,4,PHI-01-A,4.0,synthetic
+195,978-96-5415-83-0,The Silent Archive,Rohan Mehta,Apex Publishing,2010,19,1,1,REL-15-C,3.5,synthetic
+196,978-54-7690-52-5,The Glass Orchard Vol. 8,Fatima Zahra,Beacon Academic Press,2022,3,8,2,FAN-06-D,8.0,synthetic
+197,978-68-2442-50-4,Paper Cities Vol. 7,Barbara W. Tuchman,Beacon Academic Press,2019,18,1,1,TRV-14-E,9.0,synthetic
+198,978-89-9167-90-7,Iron and Ivory Vol. 1,Rohan Mehta,Beacon Academic Press,2001,7,6,2,TEC-09-B,4.5,synthetic
+199,978-49-1224-80-6,Paper Cities Vol. 4,Marcus Vance,Apex Publishing,2021,23,3,0,LIT-08-A,7.5,synthetic
+200,978-63-8905-70-3,A Cook's Journey Vol. 5,Stephen King,Penguin Random House,1999,17,5,3,CKB-04-E,6.5,synthetic
+201,978-63-6568-74-4,Principles of Mindful Living,Arthur Pendelton,Vanguard Media,2018,3,5,2,FAN-14-E,7.0,synthetic
+202,978-54-6446-80-8,Tides of Memory Vol. 3,Jared Diamond,O'Reilly Media,2024,15,8,5,CHI-14-B,8.0,synthetic
+203,978-59-3492-73-0,Ancient Civilizations Examined Vol. 8,Claire Dubois,Penguin Random House,2013,23,7,5,LIT-14-A,9.0,synthetic
+204,978-28-7717-93-2,Wanderlust Atlas Vol. 9,Dr. Helena Rostova,O'Reilly Media,2020,15,1,1,CHI-06-E,8.0,synthetic
+205,978-89-2121-40-4,The Clockwork Garden,Charlotte Bronte,Horizon Books,1997,16,1,1,YA-02-F,8.0,synthetic
+206,978-13-1753-51-0,Voices of the Valley Vol. 3,George R.R. Martin,Vanguard Media,2006,23,5,3,LIT-03-B,6.5,synthetic
+207,978-73-3344-39-7,Mastering Python Data Science Vol. 7,Priya Nair,Vanguard Media,2009,20,4,2,REF-11-A,8.5,synthetic
+208,978-85-5901-91-6,The Silent Archive Vol. 2,Yuki Sato,Vanguard Media,2009,15,6,6,CHI-05-B,5.5,synthetic
+209,978-83-5847-99-4,Wanderlust Atlas Vol. 4,Evelyn Carter,Horizon Books,2007,13,6,2,POE-01-E,9.0,synthetic
+210,978-90-1645-49-7,Beyond the Salt Flats Vol. 3,Julian Thorne,Penguin Random House,2006,21,2,2,HOR-03-A,4.5,synthetic
+211,978-31-5210-71-4,The Little Fox,Grace Whitfield,Vanguard Media,2020,17,5,0,CKB-08-A,3.5,synthetic
+212,978-81-6992-21-6,The Art of Watercolor,Arthur Pendelton,Vanguard Media,2012,22,7,1,CLS-08-C,7.5,synthetic
+213,978-92-2035-91-7,The Last Lighthouse Vol. 9,Yuki Sato,Vanguard Media,2015,11,4,3,BUS-02-B,2.5,synthetic
+214,978-68-7078-95-8,Designing Digital Experiences Vol. 9,Jane Austen,Penguin Random House,2018,5,7,2,BIO-15-D,7.5,synthetic
+215,978-37-8264-66-3,Beyond the Salt Flats Vol. 5,Herodotus,Beacon Academic Press,2016,2,6,2,SCI-09-F,5.0,synthetic
+216,978-16-6464-41-2,Neural Networks Explained Vol. 4,Tobias Klein,Penguin Random House,2001,21,1,0,HOR-14-E,4.0,synthetic
+217,978-32-2801-94-0,A History of Time Keeping Vol. 3,Claire Dubois,Beacon Academic Press,2006,5,5,1,BIO-10-C,2.5,synthetic
+218,978-77-2862-18-7,Midnight Whispers Vol. 3,Cormac McCarthy,Vanguard Media,2011,24,7,1,DYS-08-E,4.0,synthetic
+219,978-92-1510-17-7,Beyond the Salt Flats Vol. 9,Charles C. Mann,O'Reilly Media,2016,10,8,1,PSY-08-F,6.0,synthetic
+220,978-74-8048-22-1,Foundations of Data Science Vol. 9,Liam O'Connor,Horizon Books,2023,10,8,8,PSY-12-B,5.5,synthetic
+221,978-50-5176-57-2,The Renaissance Masters Vol. 2,Carlos Mendes,O'Reilly Media,1997,11,7,1,BUS-14-A,3.0,synthetic
+222,978-85-6400-95-1,The Wandering Scholar Vol. 6,Jane Austen,Vanguard Media,2022,5,1,1,BIO-14-F,2.5,synthetic
+223,978-54-7022-24-4,Recipes from the Mediterranean Vol. 8,Charles Dickens,Apex Publishing,2020,8,2,1,SLF-14-E,8.5,synthetic
+224,978-87-5381-13-2,Neural Networks Explained,Dan Brown,Horizon Books,2019,22,1,1,CLS-15-C,5.0,synthetic
+225,978-58-7878-68-5,Beyond the Horizon Vol. 1,J.D. Salinger,Vanguard Media,2004,3,4,2,FAN-13-E,7.0,synthetic
+226,978-72-8242-63-4,The Silent Archive Vol. 8,F. Scott Fitzgerald,Penguin Random House,1998,22,7,5,CLS-07-A,4.5,synthetic
+227,978-60-1897-10-3,Paper Cities Vol. 5,Howard Zinn,Apex Publishing,2019,2,4,1,SCI-13-C,4.5,synthetic
+228,978-32-3116-58-8,The Enigma Code Vol. 8,Elena Petrova,Apex Publishing,2011,24,7,5,DYS-02-D,9.0,synthetic
+229,978-50-8033-83-6,Principles of Mindful Living Vol. 1,Elena Petrova,Horizon Books,2008,15,2,1,CHI-02-D,2.5,synthetic
+230,978-60-6083-53-3,Shadows in the Garden Vol. 7,Yuval Noah Harari,Apex Publishing,1997,17,2,2,CKB-11-A,6.5,synthetic
+231,978-40-2684-28-4,Winter at Harrow Hall Vol. 6,Gabriel Garcia Marquez,Apex Publishing,2014,12,3,1,ART-13-F,3.0,synthetic
+232,978-90-6179-29-7,The Clockwork Garden Vol. 8,Dr. Helena Rostova,O'Reilly Media,2009,22,6,5,CLS-05-C,7.0,synthetic
+233,978-67-1616-17-5,Behavioral Economics Unveiled Vol. 2,George R.R. Martin,Beacon Academic Press,2015,10,8,1,PSY-10-E,6.5,synthetic
+234,978-67-4084-51-9,The Quantum Realm Vol. 9,Ray Bradbury,Penguin Random House,1999,24,1,0,DYS-08-A,8.5,synthetic
+235,978-74-3827-15-3,Dragons of the North,Elena Petrova,O'Reilly Media,2009,23,2,2,LIT-09-E,3.5,synthetic
+236,978-53-1857-90-5,The Organic Kitchen Vol. 5,Dr. Helena Rostova,Vanguard Media,1998,13,7,6,POE-05-C,8.0,synthetic
+237,978-20-3317-54-4,Case File 17,Liam O'Connor,Horizon Books,2016,5,6,3,BIO-03-E,8.0,synthetic
+238,978-26-9624-21-6,Chronicles of Nebula Vol. 7,Maurice Sendak,Vanguard Media,1995,21,6,2,HOR-05-B,4.0,synthetic
+239,978-94-6517-89-2,Winter at Harrow Hall,Harper Lee,O'Reilly Media,1999,24,1,0,DYS-03-F,8.5,synthetic
+240,978-67-4833-78-3,Ancient Civilizations Examined Vol. 4,Howard Zinn,O'Reilly Media,2023,15,5,1,CHI-06-F,7.0,synthetic
+241,978-30-4271-87-2,Urban Planning Principles Vol. 5,J.K. Rowling,Beacon Academic Press,2015,13,7,7,POE-14-C,6.5,synthetic
+242,978-20-3626-44-7,The Understudy Vol. 9,Maurice Sendak,Apex Publishing,2021,4,5,3,MYS-02-B,9.0,synthetic
+243,978-40-7326-20-5,The Understudy Vol. 1,Charlotte Bronte,Beacon Academic Press,2005,13,6,0,POE-14-F,7.5,synthetic
+244,978-70-8349-88-0,Echoes of Eternity Vol. 8,Marcus Vance,Beacon Academic Press,2003,23,3,1,LIT-14-B,6.5,synthetic
+245,978-25-1782-40-6,The Wandering Scholar Vol. 5,Priya Nair,Penguin Random House,2009,8,5,0,SLF-02-D,7.0,synthetic
+246,978-28-5772-64-0,Iron and Ivory Vol. 9,J.R.R. Tolkien,Vanguard Media,2002,19,4,4,REL-07-B,7.5,synthetic
+247,978-59-8702-15-6,Tides of Memory Vol. 6,Herodotus,Vanguard Media,2018,3,1,0,FAN-06-A,5.0,synthetic
+248,978-55-9945-53-2,The Clockwork Garden Vol. 6,Ingrid Larsen,Horizon Books,2009,5,1,1,BIO-11-B,8.5,synthetic
+249,978-75-7524-79-7,Roots of Civilization Vol. 1,J.K. Rowling,Beacon Academic Press,2019,11,5,5,BUS-04-C,5.0,synthetic
+250,978-73-9151-57-8,Principles of Mindful Living Vol. 7,Dan Brown,Beacon Academic Press,2018,11,3,3,BUS-02-D,7.0,synthetic
+251,978-20-6372-94-4,Neural Networks Explained Vol. 5,Howard Zinn,O'Reilly Media,2014,11,2,2,BUS-07-B,8.0,synthetic
+252,978-18-4866-92-5,Algorithms of Mind Vol. 8,Herodotus,O'Reilly Media,2013,2,3,0,SCI-10-B,7.5,synthetic
+253,978-93-5566-41-1,A Quiet Revolution Vol. 6,Evelyn Carter,Horizon Books,2000,13,6,3,POE-09-D,6.5,synthetic
+254,978-37-5678-98-7,Designing Digital Experiences Vol. 5,Gabriel Garcia Marquez,Beacon Academic Press,1999,23,8,1,LIT-08-B,8.0,synthetic
+255,978-18-9882-47-4,The Hidden Planet,J.D. Salinger,Horizon Books,2017,11,6,5,BUS-11-B,8.5,synthetic
+256,978-88-2412-18-4,Algorithms of Mind Vol. 6,Charles C. Mann,Horizon Books,2018,15,3,3,CHI-09-D,8.5,synthetic
+257,978-67-8632-97-8,Beyond the Horizon Vol. 6,Anne Frank,Apex Publishing,2023,21,2,2,HOR-11-E,3.5,synthetic
+258,978-30-6286-38-5,A Cook's Journey Vol. 3,Khaled Hosseini,Vanguard Media,2022,10,3,0,PSY-05-B,7.5,synthetic
+259,978-74-3762-85-9,Letters from the Coast Vol. 5,Sophia Chen,Apex Publishing,2016,20,2,2,REF-12-E,5.0,synthetic
+260,978-92-5949-71-3,Paper Cities,Nadia Rahman,Horizon Books,2007,18,5,2,TRV-08-A,8.0,synthetic
+261,978-36-6573-87-2,Behavioral Economics Unveiled Vol. 7,Barbara W. Tuchman,Horizon Books,2005,16,8,5,YA-07-B,8.5,synthetic
+262,978-47-7293-88-6,Stars and Galaxies Vol. 3,Paulo Coelho,Apex Publishing,2021,4,1,1,MYS-15-E,8.0,synthetic
+263,978-16-1828-46-7,Winter at Harrow Hall Vol. 4,Harper Lee,Horizon Books,2016,7,6,3,TEC-05-E,2.5,synthetic
+264,978-61-6995-15-6,Wanderlust Atlas Vol. 3,Amara Okafor,Penguin Random House,2012,9,6,1,PHI-06-E,4.5,synthetic
+265,978-89-2946-26-1,Beyond the Horizon Vol. 8,Charles C. Mann,Vanguard Media,2020,18,5,2,TRV-09-C,8.5,synthetic
+266,978-15-1637-27-5,Foundations of Psychology Vol. 9,Nadia Rahman,O'Reilly Media,2011,13,1,1,POE-03-E,6.5,synthetic
+267,978-88-5902-85-5,Echoes of Eternity Vol. 6,Maurice Sendak,Penguin Random House,2012,6,7,7,HIS-12-E,4.5,synthetic
+268,978-96-2795-63-9,The Last Lighthouse,Howard Zinn,Horizon Books,2022,12,6,5,ART-11-A,7.0,synthetic
+269,978-84-8871-31-8,The Last Lighthouse Vol. 4,Priya Nair,Horizon Books,2014,24,1,1,DYS-03-F,4.0,synthetic
+270,978-66-6139-63-2,Ancient Civilizations Examined Vol. 2,Jane Austen,Horizon Books,2001,7,1,1,TEC-09-E,6.0,synthetic
+271,978-81-6325-94-7,Modern Macroeconomics Vol. 3,Khaled Hosseini,O'Reilly Media,2005,17,4,1,CKB-08-E,5.0,synthetic
+272,978-34-5038-45-8,Iron and Ivory Vol. 5,Howard Zinn,Apex Publishing,2004,20,8,4,REF-12-B,8.0,synthetic
+273,978-46-2996-83-8,Foundations of Data Science Vol. 8,Jared Diamond,O'Reilly Media,2021,12,5,2,ART-13-B,4.5,synthetic
+274,978-78-5442-81-4,River of Ashes Vol. 8,Claire Dubois,Beacon Academic Press,2014,7,4,4,TEC-04-B,2.5,synthetic
+275,978-22-3252-10-8,Behavioral Economics Unveiled Vol. 6,J.D. Salinger,O'Reilly Media,2015,23,8,7,LIT-08-F,4.0,synthetic
+276,978-32-7846-32-0,River of Ashes Vol. 9,Charles C. Mann,O'Reilly Media,2000,24,1,1,DYS-15-A,2.5,synthetic
+277,978-68-9901-77-7,The Art of Simplicity Vol. 2,Claire Dubois,Penguin Random House,2009,11,5,2,BUS-04-A,5.0,synthetic
+278,978-47-4164-32-9,River of Ashes Vol. 3,Priya Nair,O'Reilly Media,2021,1,6,3,FIC-09-C,3.0,synthetic
+279,978-52-5947-84-9,A History of Time Keeping Vol. 4,Arthur Pendelton,Vanguard Media,2015,15,5,2,CHI-12-B,2.5,synthetic
+280,978-97-9233-49-1,Tides of Memory Vol. 5,Priya Nair,Vanguard Media,2006,6,7,3,HIS-04-B,6.0,synthetic
+281,978-78-4578-41-9,Foundations of Psychology Vol. 6,Tobias Klein,Beacon Academic Press,2011,14,8,7,CGN-09-F,5.0,synthetic
+282,978-51-9525-66-1,Dragons of the North Vol. 9,Carlos Mendes,Apex Publishing,2017,5,3,3,BIO-02-E,6.0,synthetic
+283,978-68-1945-81-7,The Hidden Planet Vol. 3,Carlos Mendes,Vanguard Media,2018,17,7,0,CKB-07-C,9.0,synthetic
+284,978-79-1987-18-7,The Glass Orchard Vol. 7,Julian Thorne,Vanguard Media,2008,12,2,0,ART-13-B,8.5,synthetic
+285,978-57-7266-67-6,River of Ashes,Jared Diamond,Beacon Academic Press,2016,21,7,2,HOR-11-C,3.0,synthetic
+286,978-48-8585-96-8,The Renaissance Masters Vol. 4,Aldous Huxley,Penguin Random House,2007,1,1,0,FIC-04-D,5.0,synthetic
+287,978-36-2102-22-9,The Understudy,Julian Thorne,O'Reilly Media,2014,1,4,0,FIC-04-F,2.5,synthetic
+288,978-27-9255-47-3,The Renaissance Masters Vol. 9,Omar Haddad,Penguin Random House,2005,7,1,1,TEC-04-C,3.5,synthetic
+289,978-17-3869-90-6,Tides of Memory Vol. 7,Toni Morrison,O'Reilly Media,1996,10,5,2,PSY-11-F,5.5,synthetic
+290,978-48-7167-33-8,Roots of Civilization Vol. 7,Ray Bradbury,Apex Publishing,2022,14,3,1,CGN-05-F,3.5,synthetic
+291,978-59-4978-42-3,Letters from the Coast Vol. 7,Yuval Noah Harari,Horizon Books,1997,18,3,3,TRV-14-C,3.0,synthetic
+292,978-19-4082-85-8,Principles of Modern Economics Vol. 7,F. Scott Fitzgerald,O'Reilly Media,2001,22,1,1,CLS-05-A,4.0,synthetic
+293,978-41-4350-60-3,The Understudy Vol. 2,Toni Morrison,Vanguard Media,2019,24,8,4,DYS-07-D,6.5,synthetic
+294,978-69-2615-70-5,River of Ashes Vol. 5,F. Scott Fitzgerald,Vanguard Media,2005,12,8,6,ART-01-E,9.0,synthetic
+295,978-35-6404-39-6,Algorithms of Mind Vol. 7,Charles Dickens,Apex Publishing,2010,10,3,2,PSY-05-D,8.0,synthetic
+296,978-79-9000-33-8,Voices of the Past Vol. 6,Liam O'Connor,Beacon Academic Press,2011,6,3,0,HIS-14-A,9.0,synthetic
+297,978-90-4791-18-2,Tides of Memory Vol. 1,Arthur Pendelton,Apex Publishing,2011,14,3,3,CGN-06-A,7.0,synthetic
+298,978-55-5379-60-1,The Cartographer's Daughter Vol. 4,Herodotus,O'Reilly Media,2009,20,5,4,REF-04-F,4.0,synthetic
+299,978-58-7179-80-7,Wanderlust Atlas Vol. 1,Amara Okafor,Horizon Books,1995,3,7,2,FAN-02-D,9.0,synthetic
+300,978-39-4463-98-9,The Hidden Forest Vol. 2,Ray Bradbury,Vanguard Media,1996,17,1,0,CKB-11-C,6.5,synthetic
+301,978-82-7375-96-8,The Understudy Vol. 3,Yuval Noah Harari,O'Reilly Media,2019,19,4,1,REL-13-F,8.0,synthetic
+302,978-65-4803-19-5,Chronicles of Nebula Vol. 6,Harper Lee,Penguin Random House,2014,2,2,1,SCI-13-C,2.5,synthetic
+303,978-33-7227-20-9,Paper Cities Vol. 9,George R.R. Martin,Apex Publishing,2017,13,7,1,POE-02-C,3.5,synthetic
+304,978-23-2499-10-4,The Clockwork Garden Vol. 7,Cormac McCarthy,Vanguard Media,2019,11,6,2,BUS-02-B,3.0,synthetic
+305,978-55-2524-86-9,Letters from the Coast Vol. 2,Tobias Klein,Vanguard Media,2022,1,2,1,FIC-01-C,5.5,synthetic
+306,978-44-9079-28-1,The Silent Archive Vol. 3,J.D. Salinger,O'Reilly Media,2003,9,5,3,PHI-05-D,8.5,synthetic
+307,978-32-7524-50-4,Echoes of Eternity Vol. 4,Grace Whitfield,Horizon Books,2015,16,6,3,YA-10-B,5.0,synthetic
+308,978-82-4273-85-8,The Quantum Realm Vol. 7,George Orwell,Horizon Books,2019,12,2,2,ART-01-F,6.0,synthetic
+309,978-62-9180-27-4,Foundations of Data Science Vol. 5,Paulo Coelho,Vanguard Media,2016,23,2,0,LIT-12-D,8.5,synthetic
+310,978-79-1602-56-8,The Glass Orchard Vol. 9,Harper Lee,Horizon Books,2024,23,7,1,LIT-02-B,7.5,synthetic
+311,978-22-5239-38-8,The Art of Watercolor Vol. 7,Grace Whitfield,Penguin Random House,2012,4,1,0,MYS-08-C,5.5,synthetic
+312,978-28-6707-49-5,The Last Lighthouse Vol. 7,Stephen King,Apex Publishing,2011,3,2,1,FAN-06-D,3.0,synthetic
+313,978-96-3692-41-8,Designing Digital Experiences Vol. 6,George Orwell,Penguin Random House,2000,21,2,1,HOR-09-D,6.0,synthetic
+314,978-36-5560-18-9,Urban Planning Principles Vol. 7,Hiroshi Tanaka,Penguin Random House,2000,1,4,2,FIC-06-B,6.0,synthetic
+315,978-86-7367-88-6,Designing Digital Experiences Vol. 8,Herman Melville,Beacon Academic Press,2006,17,6,2,CKB-14-D,7.0,synthetic
+316,978-96-3194-50-1,Foundations of Data Science,Paulo Coelho,Vanguard Media,1998,20,2,0,REF-06-F,3.5,synthetic
+317,978-81-3733-72-4,A Quiet Revolution Vol. 3,Claire Dubois,Apex Publishing,2005,16,3,3,YA-10-A,9.0,synthetic
+318,978-63-8272-72-2,Letters from the Coast Vol. 8,Marcus Vance,Penguin Random House,1995,14,8,3,CGN-05-A,4.5,synthetic
+319,978-80-9369-24-9,Sailing the World Vol. 3,Liam O'Connor,Vanguard Media,2019,15,8,8,CHI-14-C,6.5,synthetic
+320,978-48-1528-67-4,Iron and Ivory Vol. 7,Anne Frank,Beacon Academic Press,2009,4,4,0,MYS-13-B,4.0,synthetic
+321,978-78-5605-86-8,Roots of Civilization Vol. 4,J.D. Salinger,Vanguard Media,2017,2,6,2,SCI-05-E,4.5,synthetic
+322,978-17-5543-93-2,Wanderlust Atlas Vol. 2,Yuki Sato,Apex Publishing,2002,5,7,2,BIO-12-C,9.0,synthetic
+323,978-68-8996-51-9,The Renaissance Masters Vol. 5,Arthur Pendelton,Horizon Books,1997,23,6,5,LIT-08-F,7.5,synthetic
+324,978-37-8039-37-7,Songs of the Highlands Vol. 2,Dan Brown,Vanguard Media,2021,18,7,4,TRV-06-E,7.0,synthetic
+325,978-21-6905-42-1,Case File 17 Vol. 5,Herodotus,Horizon Books,2023,6,5,5,HIS-03-A,5.5,synthetic
+326,978-22-1017-37-7,The Clockwork Garden Vol. 4,Dr. Helena Rostova,Apex Publishing,2013,14,2,0,CGN-09-F,6.0,synthetic
+327,978-98-3165-71-1,A History of Time Keeping Vol. 6,Charlotte Bronte,O'Reilly Media,1997,4,7,1,MYS-02-C,5.0,synthetic
+328,978-18-9691-82-0,The Little Fox Vol. 7,J.R.R. Tolkien,Horizon Books,2000,5,3,3,BIO-06-F,4.0,synthetic
+329,978-22-3293-25-9,Case File 17 Vol. 8,Omar Haddad,O'Reilly Media,2006,7,2,1,TEC-06-B,4.0,synthetic
+330,978-47-1894-40-7,Recipes from the Mediterranean Vol. 9,Jared Diamond,Beacon Academic Press,2002,7,7,7,TEC-11-E,3.0,synthetic
+331,978-56-9951-97-2,The Understudy Vol. 7,Rohan Mehta,O'Reilly Media,2019,19,7,1,REL-01-E,3.0,synthetic
+332,978-74-5693-90-8,A History of Time Keeping Vol. 1,Ingrid Larsen,O'Reilly Media,2008,2,7,6,SCI-02-F,6.5,synthetic
+333,978-49-8167-40-0,The Hidden Planet Vol. 6,Paulo Coelho,Beacon Academic Press,2024,13,2,1,POE-02-D,7.0,synthetic
+334,978-27-1185-30-7,Midnight on Elm Street Vol. 3,Anne Frank,Penguin Random House,2011,4,1,1,MYS-03-C,3.5,synthetic
+335,978-57-3577-42-1,Winter at Harrow Hall Vol. 8,Charles Dickens,Horizon Books,2018,19,3,0,REL-04-F,6.5,synthetic
+336,978-32-1579-80-6,Shadows in the Garden Vol. 6,Charlotte Bronte,Vanguard Media,2002,13,3,3,POE-15-F,5.0,synthetic
+337,978-32-4656-76-0,A Quiet Revolution Vol. 9,Charles C. Mann,Beacon Academic Press,2023,22,1,1,CLS-14-C,8.5,synthetic
+338,978-82-5979-89-3,Letters from the Coast Vol. 6,Stephen King,Vanguard Media,2013,7,5,3,TEC-13-B,8.0,synthetic
+339,978-79-6675-91-0,Foundations of Psychology Vol. 7,Yuval Noah Harari,Beacon Academic Press,2019,1,4,3,FIC-14-F,8.0,synthetic
+340,978-72-1981-28-4,The Art of Simplicity Vol. 9,Marcus Vance,Beacon Academic Press,2024,8,7,3,SLF-15-E,5.5,synthetic
+341,978-84-2565-74-2,Songs of the Highlands,Priya Nair,O'Reilly Media,1997,15,2,2,CHI-10-A,5.5,synthetic
+342,978-69-6145-62-1,The Glass Orchard Vol. 2,E.B. White,Vanguard Media,2019,6,8,3,HIS-08-C,6.0,synthetic
+343,978-41-6828-60-8,Midnight on Elm Street Vol. 6,Amara Okafor,Horizon Books,2004,5,2,1,BIO-14-B,2.5,synthetic
+344,978-69-2669-27-1,Letters from the Coast,Arthur Pendelton,Beacon Academic Press,2021,8,2,0,SLF-03-B,9.0,synthetic
+345,978-63-4267-92-8,The Last Lighthouse Vol. 5,Paulo Coelho,Horizon Books,2020,13,3,0,POE-07-F,5.0,synthetic
+346,978-59-5430-33-0,The Last Lighthouse Vol. 8,Barbara W. Tuchman,Penguin Random House,2002,12,6,0,ART-15-C,2.5,synthetic
+347,978-55-3846-32-3,Stars and Galaxies Vol. 1,Herman Melville,Vanguard Media,2020,8,7,5,SLF-15-E,2.5,synthetic
+348,978-32-9035-14-1,A Quiet Revolution Vol. 4,Amara Okafor,Apex Publishing,2014,16,5,1,YA-01-E,6.0,synthetic
+349,978-57-7481-85-1,Street Photography Basics Vol. 9,Yuval Noah Harari,Vanguard Media,2005,12,2,0,ART-03-F,5.5,synthetic
+350,978-98-5825-26-2,The Last Empire Vol. 3,Omar Haddad,Beacon Academic Press,2017,13,5,4,POE-07-E,2.5,synthetic
+351,978-52-2274-40-5,Beyond the Salt Flats Vol. 2,Barbara W. Tuchman,Apex Publishing,2015,16,3,0,YA-14-F,7.5,synthetic
+352,978-98-2110-54-4,The Hidden Forest Vol. 5,Tobias Klein,Beacon Academic Press,2018,7,4,0,TEC-01-D,6.0,synthetic
+353,978-30-8393-19-0,The Last Empire Vol. 2,George R.R. Martin,Beacon Academic Press,2005,16,4,2,YA-02-A,5.0,synthetic
+354,978-65-3703-87-6,Chronicles of Nebula Vol. 8,J.D. Salinger,Beacon Academic Press,1998,23,1,1,LIT-04-B,5.5,synthetic
+355,978-48-4891-22-0,Songs of the Highlands Vol. 9,Charles C. Mann,Penguin Random House,2012,9,5,3,PHI-03-A,5.0,synthetic
+356,978-31-5781-20-7,Midnight on Elm Street Vol. 2,Liam O'Connor,Vanguard Media,2020,1,4,3,FIC-08-D,7.5,synthetic
+357,978-57-7249-57-2,Starlight Symphony Vol. 9,Cormac McCarthy,Beacon Academic Press,2003,13,3,3,POE-08-C,4.0,synthetic
+358,978-59-9561-63-8,The Hidden Planet Vol. 4,Carlos Mendes,O'Reilly Media,2013,18,1,0,TRV-08-C,3.0,synthetic
+359,978-26-1699-64-1,Urban Planning Principles Vol. 3,Carlos Mendes,O'Reilly Media,2001,7,4,1,TEC-14-E,4.5,synthetic
+360,978-24-7790-29-2,The Cartographer's Daughter Vol. 1,Charles Dickens,Penguin Random House,2013,23,7,1,LIT-15-A,7.0,synthetic
+361,978-62-5327-59-7,Street Photography Basics Vol. 5,Charles Dickens,Penguin Random House,2010,18,6,0,TRV-03-C,5.5,synthetic
+362,978-16-8785-44-5,Ancient Civilizations Examined Vol. 6,Evelyn Carter,Vanguard Media,2021,23,4,2,LIT-05-C,9.0,synthetic
+363,978-66-6257-44-6,The Silent Archive Vol. 4,Harper Lee,Horizon Books,1997,5,5,1,BIO-08-B,9.0,synthetic
+364,978-18-6097-74-6,The Art of Watercolor Vol. 6,Claire Dubois,Penguin Random House,2023,2,3,0,SCI-03-B,9.0,synthetic
+365,978-69-9275-60-1,Case File 17 Vol. 4,Carlos Mendes,Beacon Academic Press,2002,9,6,2,PHI-08-E,6.0,synthetic
+366,978-43-2480-46-0,The Last Lighthouse Vol. 6,Jared Diamond,Beacon Academic Press,2000,12,3,1,ART-14-B,7.5,synthetic
+367,978-92-3837-86-0,Winter at Harrow Hall Vol. 1,Charlotte Bronte,Vanguard Media,2014,16,3,2,YA-12-F,7.5,synthetic
+368,978-42-4575-69-4,Stars and Galaxies Vol. 7,Carlos Mendes,Penguin Random House,2021,12,8,6,ART-10-A,2.5,synthetic
+369,978-94-6236-97-2,Principles of Modern Economics Vol. 4,Omar Haddad,Beacon Academic Press,2015,2,7,7,SCI-05-C,5.5,synthetic
+370,978-63-6428-57-4,River of Ashes Vol. 6,Herman Melville,Vanguard Media,2009,8,5,0,SLF-08-A,9.0,synthetic
+371,978-74-2963-97-6,The Clockwork Garden Vol. 2,Khaled Hosseini,Vanguard Media,2008,16,4,0,YA-14-B,3.5,synthetic
+372,978-33-2324-72-5,Principles of Modern Economics Vol. 8,Priya Nair,Apex Publishing,2005,5,6,5,BIO-01-A,6.0,synthetic
+373,978-61-8029-71-6,Street Photography Basics Vol. 7,Arthur Pendelton,Beacon Academic Press,2012,21,7,3,HOR-12-C,2.5,synthetic
+374,978-38-6641-49-2,Principles of Modern Economics Vol. 1,Hiroshi Tanaka,O'Reilly Media,2011,21,4,4,HOR-05-B,3.0,synthetic
+375,978-53-9031-55-3,Midnight on Elm Street Vol. 7,J.D. Salinger,O'Reilly Media,1995,22,3,1,CLS-04-F,3.5,synthetic
+376,978-86-1785-94-1,Roots of Civilization Vol. 5,Liam O'Connor,Beacon Academic Press,1996,18,1,0,TRV-07-D,5.5,synthetic
+377,978-94-2654-94-8,Songs of the Highlands Vol. 1,Dan Brown,Penguin Random House,2014,10,7,2,PSY-07-A,6.5,synthetic
+378,978-87-4272-43-8,The Architecture of Dreams Vol. 2,Gabriel Garcia Marquez,Vanguard Media,2017,16,4,3,YA-05-B,2.5,synthetic
+379,978-52-4842-10-0,Letters from the Coast Vol. 4,Fatima Zahra,Beacon Academic Press,2024,23,8,1,LIT-14-E,7.5,synthetic
+380,978-22-5192-92-3,Paper Cities Vol. 2,Stephen King,Vanguard Media,2003,17,2,1,CKB-01-A,9.0,synthetic
+381,978-22-1751-11-2,Wanderlust Atlas Vol. 6,Fatima Zahra,Horizon Books,2000,14,2,1,CGN-06-D,7.0,synthetic
+382,978-59-8835-63-2,Midnight Whispers Vol. 7,Liam O'Connor,Apex Publishing,2017,15,5,5,CHI-01-B,3.0,synthetic
+383,978-97-3140-71-7,The Silent Archive Vol. 7,Liam O'Connor,O'Reilly Media,2009,12,1,0,ART-02-C,7.5,synthetic
+384,978-95-6542-76-8,The Enigma Code Vol. 9,Yuki Sato,Horizon Books,2014,24,4,0,DYS-07-F,8.0,synthetic
+385,978-61-4850-20-7,Behavioral Economics Unveiled Vol. 9,Cormac McCarthy,Penguin Random House,2009,21,7,1,HOR-14-D,6.0,synthetic
+386,978-21-5990-75-8,Deep Learning Foundations Vol. 1,F. Scott Fitzgerald,Horizon Books,2016,18,1,1,TRV-06-C,9.0,synthetic
+387,978-55-5783-80-8,Designing Digital Experiences Vol. 4,Herodotus,Horizon Books,1998,1,6,0,FIC-15-B,6.0,synthetic
+388,978-60-4532-68-3,Deep Learning Foundations Vol. 4,Elena Petrova,Vanguard Media,1998,7,2,1,TEC-01-F,9.0,synthetic
+389,978-26-2696-59-9,A Cook's Journey Vol. 9,Harper Lee,Vanguard Media,2011,6,3,3,HIS-07-E,8.0,synthetic
+390,978-80-4560-35-3,Echoes of Eternity Vol. 9,J.R.R. Tolkien,Horizon Books,2004,10,6,5,PSY-06-F,3.5,synthetic
+391,978-55-8870-84-9,Midnight Whispers Vol. 6,Fatima Zahra,Horizon Books,2008,23,2,2,LIT-12-E,4.5,synthetic
+392,978-28-1869-95-0,The Hidden Planet Vol. 2,Gabriel Garcia Marquez,Vanguard Media,2019,1,7,2,FIC-05-F,4.5,synthetic
+393,978-75-5712-98-0,Voices of the Valley Vol. 9,Jared Diamond,O'Reilly Media,2008,13,4,2,POE-09-A,2.5,synthetic
+394,978-85-9955-87-3,Principles of Mindful Living Vol. 8,Ingrid Larsen,Horizon Books,2001,8,6,2,SLF-08-B,7.5,synthetic
+395,978-58-1665-64-4,Beyond the Horizon Vol. 3,Toni Morrison,Vanguard Media,1999,24,2,0,DYS-10-C,2.5,synthetic
+396,978-19-6207-77-3,Midnight on Elm Street Vol. 5,George Orwell,Penguin Random House,1997,16,6,6,YA-09-B,5.5,synthetic
+397,978-37-6437-52-5,Iron and Ivory Vol. 2,George R.R. Martin,Apex Publishing,2019,12,4,4,ART-09-D,6.5,synthetic
+398,978-58-2857-59-4,Urban Planning Principles Vol. 4,E.B. White,Horizon Books,2004,2,6,0,SCI-15-E,9.0,synthetic
+399,978-36-4492-97-6,Street Photography Basics Vol. 1,Hiroshi Tanaka,Apex Publishing,2012,21,2,2,HOR-15-F,8.5,synthetic
+400,978-65-6183-12-6,Case File 17 Vol. 7,Carlos Mendes,Beacon Academic Press,2012,15,7,0,CHI-11-F,7.0,synthetic
+401,978-46-8170-58-6,Deep Learning Foundations Vol. 5,Fatima Zahra,Beacon Academic Press,2010,20,2,0,REF-09-B,3.5,synthetic
+402,978-48-7113-11-8,Principles of Mindful Living Vol. 9,Toni Morrison,Apex Publishing,1998,10,3,0,PSY-01-E,7.0,synthetic
+403,978-92-9397-28-2,The Art of Simplicity Vol. 6,George Orwell,Apex Publishing,2014,7,7,4,TEC-04-A,3.5,synthetic
+404,978-26-4842-22-4,Starlight Symphony Vol. 8,J.R.R. Tolkien,Beacon Academic Press,2023,11,6,1,BUS-06-D,6.0,synthetic
+405,978-50-5033-38-6,The Hidden Planet Vol. 7,Dan Brown,Vanguard Media,1999,6,1,1,HIS-15-D,6.0,synthetic
+406,978-19-1305-74-0,Dragons of the North Vol. 5,Herman Melville,Penguin Random House,2007,24,2,2,DYS-04-A,6.5,synthetic
+407,978-27-8613-74-8,Foundations of Psychology Vol. 4,Marcus Vance,O'Reilly Media,2006,19,5,4,REL-01-F,4.0,synthetic
+408,978-82-3395-71-5,The Art of Watercolor Vol. 8,Julian Thorne,Apex Publishing,2019,6,3,3,HIS-04-A,4.5,synthetic
+409,978-59-8695-68-0,The Organic Kitchen Vol. 4,Julian Thorne,Horizon Books,2005,17,6,0,CKB-12-E,7.5,synthetic
+410,978-56-2275-76-4,The Glass Orchard Vol. 3,Jared Diamond,Apex Publishing,2011,13,7,6,POE-06-C,6.0,synthetic
+411,978-94-4773-63-5,Recipes from the Mediterranean Vol. 3,Omar Haddad,Beacon Academic Press,2010,12,2,2,ART-08-D,4.0,synthetic
+412,978-43-3949-76-6,The Clockwork Garden Vol. 3,Harper Lee,Penguin Random House,2015,2,3,0,SCI-15-F,8.0,synthetic
+413,978-84-3979-89-8,Voices of the Valley Vol. 4,J.K. Rowling,Apex Publishing,2018,14,3,2,CGN-15-D,7.0,synthetic
+414,978-29-2577-32-7,The Quantum Realm Vol. 1,J.R.R. Tolkien,Penguin Random House,1996,7,7,1,TEC-02-D,7.5,synthetic
+415,978-54-2600-64-2,Songs of the Highlands Vol. 4,J.K. Rowling,O'Reilly Media,2019,16,7,3,YA-15-A,4.5,synthetic
+416,978-57-8925-42-4,The Silent Echo Vol. 9,Charles Dickens,Vanguard Media,2019,16,3,3,YA-12-B,9.0,synthetic
+417,978-30-7375-91-0,Deep Learning Foundations Vol. 7,Nadia Rahman,Beacon Academic Press,2021,11,1,0,BUS-08-E,5.5,synthetic
+418,978-87-1618-59-6,Chronicles of Nebula Vol. 4,J.R.R. Tolkien,Horizon Books,2011,12,2,1,ART-12-E,2.5,synthetic
+419,978-34-1550-86-8,The Clockwork Garden Vol. 1,Khaled Hosseini,Horizon Books,2002,7,5,4,TEC-03-F,2.5,synthetic
+420,978-54-5530-38-9,Letters from the Coast Vol. 9,Gabriel Garcia Marquez,O'Reilly Media,2024,19,6,3,REL-10-A,4.5,synthetic
+421,978-98-8254-58-9,The Hidden Planet Vol. 5,Ray Bradbury,Apex Publishing,2019,18,5,2,TRV-13-D,7.5,synthetic
+422,978-58-4610-96-3,Voices of the Valley Vol. 2,Nadia Rahman,Vanguard Media,2008,9,2,1,PHI-09-E,2.5,synthetic
+423,978-73-4271-40-3,Dragons of the North Vol. 3,J.K. Rowling,Apex Publishing,2002,24,4,1,DYS-14-B,9.0,synthetic
+424,978-11-4452-58-9,Songs of the Highlands Vol. 6,Hiroshi Tanaka,Vanguard Media,2006,23,1,1,LIT-03-E,4.5,synthetic
+425,978-99-7099-56-6,The Organic Kitchen Vol. 7,Dan Brown,O'Reilly Media,2000,7,7,2,TEC-10-F,4.0,synthetic
+426,978-42-1781-60-1,The Cartographer's Daughter Vol. 6,Yuki Sato,Apex Publishing,1996,16,5,1,YA-14-C,6.0,synthetic
+427,978-96-4259-83-9,Starlight Symphony Vol. 7,Liam O'Connor,Horizon Books,2012,4,6,1,MYS-13-C,5.0,synthetic
+428,978-56-9535-67-6,Foundations of Data Science Vol. 7,J.D. Salinger,Apex Publishing,2022,9,8,0,PHI-03-F,4.0,synthetic
+429,978-60-2687-22-1,Tides of Memory Vol. 2,Ray Bradbury,Penguin Random House,1996,7,3,0,TEC-13-D,6.5,synthetic
+430,978-66-3071-26-8,The Little Fox Vol. 4,J.D. Salinger,Beacon Academic Press,1996,8,5,5,SLF-06-C,9.0,synthetic
+431,978-77-9745-49-5,Songs of the Highlands Vol. 8,Ray Bradbury,Penguin Random House,2002,21,7,1,HOR-08-C,5.0,synthetic
+432,978-76-3233-54-4,The Silent Echo Vol. 5,Ray Bradbury,Penguin Random House,1995,1,1,1,FIC-13-D,4.5,synthetic
+433,978-81-8161-60-3,Roots of Civilization Vol. 6,J.D. Salinger,Horizon Books,2018,7,7,6,TEC-14-D,4.0,synthetic
+434,978-46-9715-44-6,Starlight Symphony Vol. 4,Gabriel Garcia Marquez,Beacon Academic Press,2000,17,5,1,CKB-05-A,7.5,synthetic
+435,978-78-1362-33-1,Paper Cities Vol. 1,George R.R. Martin,Vanguard Media,1999,5,1,1,BIO-12-A,4.0,synthetic
+436,978-69-1519-52-1,Recipes from the Mediterranean Vol. 5,Rohan Mehta,Apex Publishing,1996,16,6,2,YA-13-D,3.0,synthetic
+437,978-11-2998-41-6,Iron and Ivory Vol. 4,Ingrid Larsen,O'Reilly Media,2002,9,7,0,PHI-04-D,8.0,synthetic
+438,978-97-6113-51-2,Street Photography Basics Vol. 4,Priya Nair,Horizon Books,1996,16,7,1,YA-05-D,7.5,synthetic
+439,978-90-1983-17-5,Shadows in the Garden Vol. 2,Liam O'Connor,Apex Publishing,2017,22,6,4,CLS-13-A,3.5,synthetic
+440,978-18-9702-29-7,The Last Empire Vol. 8,George R.R. Martin,Vanguard Media,2012,9,3,2,PHI-08-A,8.5,synthetic
+441,978-51-2037-94-8,The Little Fox Vol. 6,Jared Diamond,Apex Publishing,2011,20,4,3,REF-13-E,3.5,synthetic
+442,978-15-3126-32-0,River of Ashes Vol. 2,Gabriel Garcia Marquez,Beacon Academic Press,2010,17,2,0,CKB-02-A,7.0,synthetic
+443,978-57-1955-88-4,Chronicles of Nebula Vol. 1,Khaled Hosseini,Beacon Academic Press,2018,12,7,1,ART-14-C,3.0,synthetic
+444,978-74-6529-94-2,The Little Fox Vol. 3,E.B. White,Penguin Random House,2009,18,7,5,TRV-15-C,6.5,synthetic
+445,978-56-8412-67-6,A Quiet Revolution Vol. 7,Arthur Pendelton,Horizon Books,1996,18,5,2,TRV-10-A,6.5,synthetic
+446,978-22-1618-68-5,Case File 17 Vol. 9,Sophia Chen,Apex Publishing,2003,19,3,2,REL-15-E,4.0,synthetic
+447,978-82-4562-19-5,Sailing the World Vol. 5,Tobias Klein,O'Reilly Media,2000,3,7,7,FAN-14-F,8.0,synthetic
+448,978-65-7824-25-3,A Quiet Revolution Vol. 1,Grace Whitfield,Horizon Books,2022,11,6,4,BUS-15-A,7.5,synthetic
+449,978-51-9231-99-3,Behavioral Economics Unveiled Vol. 1,Sophia Chen,Beacon Academic Press,2016,11,3,3,BUS-08-E,7.0,synthetic
+450,978-28-3165-53-1,Winter at Harrow Hall Vol. 7,Ray Bradbury,Penguin Random House,2018,10,7,0,PSY-09-D,4.5,synthetic
+451,978-60-4212-81-9,The Art of Watercolor Vol. 9,Grace Whitfield,Penguin Random House,2002,7,8,3,TEC-02-C,8.5,synthetic
+452,978-64-6984-54-3,The Wandering Scholar Vol. 2,Barbara W. Tuchman,Vanguard Media,2014,4,7,0,MYS-13-C,3.5,synthetic
+453,978-98-2823-49-7,The Understudy Vol. 5,Ray Bradbury,Beacon Academic Press,2005,1,6,1,FIC-12-E,4.0,synthetic
+454,978-58-9631-15-4,Letters from the Coast Vol. 3,J.D. Salinger,Beacon Academic Press,2004,23,1,0,LIT-13-F,7.0,synthetic
+455,978-23-1312-47-6,Beyond the Horizon Vol. 5,Charlotte Bronte,O'Reilly Media,2011,22,6,5,CLS-02-C,6.0,synthetic
+456,978-15-5053-77-4,Midnight Whispers Vol. 8,Yuval Noah Harari,O'Reilly Media,2007,18,1,0,TRV-01-C,7.5,synthetic
+457,978-17-5221-59-0,The Last Empire Vol. 5,Toni Morrison,Vanguard Media,2002,8,5,1,SLF-06-D,7.5,synthetic
+458,978-67-9883-26-3,A Quiet Revolution Vol. 5,Liam O'Connor,Apex Publishing,2013,20,6,4,REF-11-B,9.0,synthetic
+459,978-50-2111-81-8,Case File 17 Vol. 3,Omar Haddad,Beacon Academic Press,2000,21,3,2,HOR-14-B,8.0,synthetic
+460,978-39-1427-55-1,Beyond the Salt Flats Vol. 4,Yuki Sato,O'Reilly Media,1999,20,4,4,REF-14-E,6.0,synthetic
+461,978-76-2791-67-7,Modern Macroeconomics Vol. 9,Julian Thorne,Apex Publishing,2011,17,1,1,CKB-12-A,6.5,synthetic
+462,978-21-9202-24-2,Songs of the Highlands Vol. 3,Ingrid Larsen,Penguin Random House,2023,15,8,8,CHI-03-D,5.5,synthetic
+463,978-75-3619-58-8,The Clockwork Garden Vol. 9,Jared Diamond,Beacon Academic Press,2019,23,7,2,LIT-15-C,7.0,synthetic
+464,978-87-9084-40-3,A History of Time Keeping Vol. 8,Herman Melville,Horizon Books,2010,18,1,1,TRV-07-D,3.0,synthetic
+465,978-88-3906-68-9,Behavioral Economics Unveiled Vol. 3,Herodotus,Beacon Academic Press,1997,6,5,2,HIS-06-C,5.5,synthetic
+466,978-88-1953-23-9,The Hidden Forest Vol. 9,Omar Haddad,Horizon Books,2011,7,4,0,TEC-08-F,8.0,synthetic
+467,978-26-9132-76-7,Foundations of Data Science Vol. 6,Frank Herbert,Apex Publishing,2023,9,6,4,PHI-04-F,4.5,synthetic
+468,978-11-4296-98-4,The Silent Echo Vol. 6,J.K. Rowling,Beacon Academic Press,2004,12,4,2,ART-09-E,5.0,synthetic
+469,978-82-1477-32-3,Street Photography Basics Vol. 6,Yuval Noah Harari,Vanguard Media,2024,11,7,7,BUS-15-D,8.5,synthetic
+470,978-76-5904-82-5,Dragons of the North Vol. 7,Toni Morrison,Penguin Random House,1995,24,1,0,DYS-10-F,5.0,synthetic
+471,978-53-7147-90-8,Roots of Civilization Vol. 3,J.D. Salinger,Penguin Random House,2014,9,1,1,PHI-03-E,3.0,synthetic
+472,978-67-5958-37-8,Stars and Galaxies Vol. 8,Howard Zinn,Apex Publishing,1998,8,6,2,SLF-13-A,8.5,synthetic
+473,978-34-6572-71-8,Urban Planning Principles Vol. 8,Howard Zinn,Vanguard Media,1999,17,3,0,CKB-14-E,7.5,synthetic
+474,978-76-2897-10-4,Echoes of Eternity Vol. 1,Julian Thorne,Horizon Books,2022,15,7,1,CHI-06-D,2.5,synthetic
+475,978-36-9888-54-8,Mastering Python Data Science Vol. 1,Barbara W. Tuchman,Vanguard Media,1999,20,2,2,REF-13-C,7.0,synthetic
+476,978-96-1826-23-6,Iron and Ivory Vol. 3,Amara Okafor,Beacon Academic Press,2008,1,8,6,FIC-03-F,7.0,synthetic
+477,978-49-6444-35-8,Dragons of the North Vol. 8,Marcus Vance,O'Reilly Media,2013,20,6,1,REF-02-F,6.0,synthetic
+478,978-38-3354-88-4,Deep Learning Foundations Vol. 8,Herodotus,O'Reilly Media,2000,16,4,2,YA-13-C,6.0,synthetic
+479,978-71-8556-31-4,Paper Cities Vol. 8,Ingrid Larsen,Vanguard Media,2014,4,6,4,MYS-03-E,3.0,synthetic
+480,978-48-9728-69-6,Roots of Civilization Vol. 9,Herman Melville,O'Reilly Media,2002,21,2,2,HOR-04-E,3.5,synthetic
+481,978-92-2007-21-3,Beyond the Horizon Vol. 7,Claire Dubois,Penguin Random House,2023,11,8,0,BUS-13-B,7.5,synthetic
+482,978-35-4369-97-5,Foundations of Psychology Vol. 5,Howard Zinn,Penguin Random House,2020,13,8,4,POE-15-D,8.0,synthetic
+483,978-88-9362-61-2,Case File 17 Vol. 2,George R.R. Martin,Beacon Academic Press,2006,19,1,0,REL-01-F,6.5,synthetic
+484,978-90-6212-58-6,Voices of the Valley Vol. 7,Jared Diamond,O'Reilly Media,2012,23,7,3,LIT-11-B,6.0,synthetic
+485,978-38-4044-64-9,The Wandering Scholar Vol. 8,Arthur Pendelton,Penguin Random House,2010,13,6,6,POE-12-B,8.0,synthetic
+486,978-14-1620-82-7,Winter at Harrow Hall Vol. 9,Elena Petrova,Vanguard Media,1998,19,6,4,REL-08-F,3.0,synthetic
+487,978-41-8740-90-1,Voices of the Past Vol. 9,Carlos Mendes,Horizon Books,2012,20,2,2,REF-05-E,2.5,synthetic
+488,978-17-8752-84-2,The Architecture of Dreams Vol. 5,Charles Dickens,Beacon Academic Press,2016,24,5,2,DYS-13-F,7.0,synthetic
+489,978-45-5129-26-9,Algorithms of Mind Vol. 2,Dan Brown,Vanguard Media,2022,5,2,1,BIO-01-F,3.0,synthetic
+490,978-20-3376-86-2,Shadows in the Garden Vol. 9,Frank Herbert,O'Reilly Media,2019,2,6,3,SCI-04-F,6.0,synthetic
+491,978-24-1860-31-7,Recipes from the Mediterranean Vol. 6,Charles C. Mann,O'Reilly Media,2004,2,5,3,SCI-12-E,4.0,synthetic
+492,978-11-5731-67-6,The Quantum Realm Vol. 3,Carlos Mendes,Vanguard Media,2011,17,7,0,CKB-02-E,7.5,synthetic
+493,978-18-1195-62-1,Midnight Whispers Vol. 1,Khaled Hosseini,Beacon Academic Press,2016,22,1,1,CLS-06-B,8.0,synthetic
+494,978-42-5826-69-1,Echoes of Eternity Vol. 3,Priya Nair,O'Reilly Media,2024,4,3,2,MYS-13-D,8.0,synthetic
+495,978-17-7271-59-5,Street Photography Basics Vol. 3,Amara Okafor,Vanguard Media,2021,3,5,2,FAN-03-D,3.0,synthetic
+496,978-14-7397-44-2,Street Photography Basics Vol. 8,Yuki Sato,Vanguard Media,2023,5,1,1,BIO-10-A,6.5,synthetic
+497,978-47-4327-32-8,The Organic Kitchen Vol. 6,Julian Thorne,O'Reilly Media,2016,3,8,3,FAN-05-F,5.5,synthetic
+498,978-90-8175-34-2,Dragons of the North Vol. 6,Julian Thorne,Apex Publishing,1995,16,2,2,YA-10-B,6.0,synthetic
+499,978-61-2936-37-8,Algorithms of Mind Vol. 1,Stephen King,Horizon Books,2022,11,1,0,BUS-12-E,4.0,synthetic
+500,978-85-2047-23-1,Dragons of the North Vol. 2,Frank Herbert,Penguin Random House,2020,15,3,1,CHI-02-B,5.5,synthetic

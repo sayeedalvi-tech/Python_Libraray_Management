@@ -1,0 +1,12 @@
+emp_id,emp_name,position,salary,branch_id,username,email,password_hash,status,created_at
+E101,John Doe,Clerk,60000.0,B001,john.doe,john.doe@librarynet.edu,$2b$12$dd9b6537506fcf9cd7fdb2d9958e356b,Active,2025-08-31 04:23:40
+E102,Jane Smith,Clerk,45000.0,B002,jane.smith,jane.smith@librarynet.edu,$2b$12$cabd808ab8dbe431fa816c9b48fb99c0,Active,2026-05-03 04:23:40
+E103,Mike Johnson,Librarian,55000.0,B001,mike.johnson,mike.johnson@librarynet.edu,$2b$12$ff45fe3d4b1a1306c2ee16f68fcad542,Active,2024-11-13 04:23:40
+E104,Emily Davis,Assistant,40000.0,B001,emily.davis,emily.davis@librarynet.edu,$2b$12$1be1b25b5b37a8db020cbc483d4b0e47,Active,2026-04-18 04:23:40
+E105,Sarah Brown,Assistant,42000.0,B001,sarah.brown,sarah.brown@librarynet.edu,$2b$12$4565c5a9ff700a404eb7064db8c09667,Active,2025-11-24 04:23:40
+E106,Michelle Ramirez,Assistant,43000.0,B001,michelle.ramirez,michelle.ramirez@librarynet.edu,$2b$12$749f65a81a54b7f1ca085c3e1b7e1855,Active,2025-11-21 04:23:40
+E107,Michael Thompson,Clerk,62000.0,B005,michael.thompson,michael.thompson@librarynet.edu,$2b$12$454740b9742ebb4d26b54bbe4c5cfb87,Active,2025-09-01 04:23:40
+E108,Jessica Taylor,Clerk,46000.0,B004,jessica.taylor,jessica.taylor@librarynet.edu,$2b$12$ef713cb4a9f99b53db7e563f4022b7c4,Active,2024-10-10 04:23:40
+E109,Daniel Anderson,Manager,57000.0,B003,daniel.anderson,daniel.anderson@librarynet.edu,$2b$12$1a16c53ccfb7a397ea6c8da172de8ecb,Active,2025-02-24 04:23:40
+E110,Laura Martinez,Manager,41000.0,B005,laura.martinez,laura.martinez@librarynet.edu,$2b$12$9ffac7db50a049c41073fa8e39018dd0,Active,2024-05-27 04:23:40
+E111,Christopher Lee,Assistant,65000.0,B005,christopher.lee,christopher.lee@librarynet.edu,$2b$12$52a1850806116d13af96f0d4214d29a5,Active,2025-06-01 04:23:40
