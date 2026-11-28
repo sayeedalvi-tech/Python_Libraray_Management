@@ -38,7 +38,8 @@ def _test_db(app):
         password=os.environ.get('DB_PASSWORD', ''),
     )
     cur = conn.cursor()
-    cur.execute("CREATE DATABASE IF NOT EXISTS library_analytics_test "
+    cur.execute("DROP DATABASE IF EXISTS library_analytics_test")
+    cur.execute("CREATE DATABASE library_analytics_test "
                 "CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci")
     conn.commit()
 
@@ -47,17 +48,35 @@ def _test_db(app):
         _db.create_all()
         yield
         # Drop using raw SQL (avoids use_alter FK name bug in drop_all)
-        from sqlalchemy import text
-        with _db.engine.connect() as conn:
-            conn.execute(text("SET FOREIGN_KEY_CHECKS = 0"))
-            for tbl in reversed(_db.metadata.sorted_tables):
-                conn.execute(text(f"DROP TABLE IF EXISTS `{tbl.name}`"))
-            conn.execute(text("SET FOREIGN_KEY_CHECKS = 1"))
-            conn.commit()
+        try:
+            from sqlalchemy import text
+            with _db.engine.connect() as sa_conn:
+                sa_conn.execute(text("SET FOREIGN_KEY_CHECKS = 0"))
+                for tbl in reversed(_db.metadata.sorted_tables):
+                    sa_conn.execute(text(f"DROP TABLE IF EXISTS `{tbl.name}`"))
+                sa_conn.execute(text("SET FOREIGN_KEY_CHECKS = 1"))
+                sa_conn.commit()
+        except Exception:
+            pass
+        finally:
+            try:
+                _db.session.remove()
+            except Exception:
+                pass
+            try:
+                _db.engine.dispose()
+            except Exception:
+                pass
 
-    cur.execute("DROP DATABASE IF EXISTS library_analytics_test")
-    conn.commit()
-    conn.close()
+    try:
+        cur.execute("DROP DATABASE IF EXISTS library_analytics_test")
+        conn.commit()
+    except Exception:
+        pass
+    try:
+        conn.close()
+    except Exception:
+        pass
 
 
 # ─────────────────────────────────────────────────────────────────
@@ -159,6 +178,13 @@ class TestUniqueConstraints:
         from app.models.book import Book
         from sqlalchemy.exc import IntegrityError
         with app.app_context():
+            for bid in [9001, 9002]:
+                b = db.session.get(Book, bid)
+                if b: db.session.delete(b)
+            c = db.session.get(Category, 900)
+            if c: db.session.delete(c)
+            db.session.commit()
+
             cat = Category(category_id=900, name='UniqueTest Cat',
                            section_code='UTC')
             b1 = Book(book_id=9001, isbn='978-TEST-0001', title='T1',
@@ -173,12 +199,20 @@ class TestUniqueConstraints:
             with pytest.raises(IntegrityError):
                 db.session.commit()
             db.session.rollback()
+            db.session.delete(b1)
+            db.session.delete(cat)
+            db.session.commit()
 
     def test_duplicate_username_rejected(self, app):
         from app.extensions import db
         from app.models.employee import Employee
         from sqlalchemy.exc import IntegrityError
         with app.app_context():
+            for eid in ['E910', 'E911']:
+                e = db.session.get(Employee, eid)
+                if e: db.session.delete(e)
+            db.session.commit()
+
             e1 = Employee(
                 emp_id='E910', emp_name='U1', position='Clerk',
                 branch_id='T001', username='dup.user', email='u1@t.com',
@@ -195,12 +229,26 @@ class TestUniqueConstraints:
             with pytest.raises(IntegrityError):
                 db.session.commit()
             db.session.rollback()
+            db.session.delete(e1)
+            db.session.commit()
 
     def test_duplicate_barcode_rejected(self, app):
         from app.extensions import db
+        from app.models.category import Category
+        from app.models.book import Book
         from app.models.book_copy import BookCopy
         from sqlalchemy.exc import IntegrityError
         with app.app_context():
+            for cid in [9001, 9002]:
+                c = db.session.get(BookCopy, cid)
+                if c: db.session.delete(c)
+            b = db.session.get(Book, 9001)
+            if not b:
+                cat = db.session.get(Category, 900) or Category(category_id=900, name='UniqueTest Cat', section_code='UTC')
+                b = Book(book_id=9001, isbn='978-TEST-0001', title='T1', author='A1', category_id=900, total_copies=1, available_copies=1, source='synthetic')
+                db.session.add_all([cat, b])
+            db.session.commit()
+
             c1 = BookCopy(copy_id=9001, book_id=9001, barcode='BC-TEST-0001')
             c2 = BookCopy(copy_id=9002, book_id=9001, barcode='BC-TEST-0001')
             db.session.add(c1)
@@ -209,20 +257,24 @@ class TestUniqueConstraints:
             with pytest.raises(IntegrityError):
                 db.session.commit()
             db.session.rollback()
+            db.session.delete(c1)
+            db.session.commit()
 
     def test_duplicate_section_code_rejected(self, app):
         from app.extensions import db
         from app.models.category import Category
         from sqlalchemy.exc import IntegrityError
         with app.app_context():
-            c1 = Category(category_id=901, name='SC Cat 1', section_code='SCX')
-            c2 = Category(category_id=902, name='SC Cat 2', section_code='SCX')
+            c1 = Category(name='SC Cat 1', section_code='SCX')
+            c2 = Category(name='SC Cat 2', section_code='SCX')
             db.session.add(c1)
             db.session.commit()
             db.session.add(c2)
             with pytest.raises(IntegrityError):
                 db.session.commit()
             db.session.rollback()
+            db.session.delete(c1)
+            db.session.commit()
 
 
 # ─────────────────────────────────────────────────────────────────
@@ -323,8 +375,7 @@ class TestFinePaymentAggregation:
             db.session.rollback()
 
     def test_voided_payment_excluded(self, app):
-        """Voided payments: amount_paid property returns raw SUM (all rows).
-        Void exclusion is enforced at the service layer, not the property."""
+        """Voided payments are excluded from fine.amount_paid dynamic sum."""
         from app.extensions import db
         from app.models.fine_payment import FinePayment
         with app.app_context():
@@ -333,8 +384,9 @@ class TestFinePaymentAggregation:
             pay = db.session.get(FinePayment, 8500)
             pay.is_voided = True
             db.session.commit()
-            # Property still returns SUM of all rows; service excludes voided
-            assert fine.amount_paid == 6.00
+            # Voided payment (2.50) is excluded; active payment is 3.50
+            assert fine.amount_paid == 3.50
+            assert fine.outstanding_amount == 6.50
             db.session.rollback()
 
 

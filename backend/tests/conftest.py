@@ -21,7 +21,15 @@ def app():
     Phase 3 overrides this in its own conftest.
     """
     from app import create_app
-    return create_app('testing')
+    application = create_app('testing')
+    yield application
+    # Gracefully dispose engine on session teardown to avoid lost-connection errors
+    try:
+        from app.extensions import db
+        db.session.remove()
+        db.engine.dispose()
+    except Exception:
+        pass
 
 
 @pytest.fixture
